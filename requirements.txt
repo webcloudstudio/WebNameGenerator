@@ -1,0 +1,5 @@
+# No external dependencies required for basic functionality
+# The script uses only Python standard library (socket, argparse, sys, typing, itertools)
+
+# Optional: For more advanced DNS checking, you could add:
+# dnspython==2.4.2

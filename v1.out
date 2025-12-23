@@ -1,0 +1,861 @@
+Loading word lists...
+Loaded 33 words from words_list1.txt (8 romantic, 14 positive)
+Loaded 30 words from words_list2.txt (11 romantic, 12 positive)
+Checking TLDs: com, net, org
+Generated 1545 domain combinations (filtered to romantic only)
+Total combinations to check: 1545
+
+Checking domain availability...
+Checked 100/1545 domains...Checked 200/1545 domains...Checked 300/1545 domains...Checked 400/1545 domains...Checked 500/1545 domains...Checked 600/1545 domains...Checked 700/1545 domains...Checked 800/1545 domains...Checked 900/1545 domains...Checked 1000/1545 domains...Checked 1100/1545 domains...Checked 1200/1545 domains...Checked 1300/1545 domains...Checked 1400/1545 domains...Checked 1500/1545 domains...
+Completed! Checked 1545 domains.
+
+================================================================================
+AVAILABLE DOMAINS: 845
+================================================================================
+Domain                         Rating   Notes
+--------------------------------------------------------------------------------
+meetsingles.com                10/10     hard to spell, positive tone
+meethearts.net                 10/10     hard to spell, positive tone
+meethearts.org                 10/10     hard to spell, positive tone
+meetcircle.org                 10/10     hard to spell, positive tone
+meetconnect.net                10/10     hard to spell, positive tone
+meetconnect.org                10/10     hard to spell, positive tone
+meetmatch.org                  10/10     hard to spell, positive tone
+meetlink.com                   10/10     hard to spell, positive tone
+meetlink.net                   10/10     hard to spell, positive tone
+meetbonds.com                  10/10     hard to spell, positive tone
+meetbonds.net                  10/10     hard to spell, positive tone
+meetbonds.org                  10/10     hard to spell, positive tone
+meetmates.net                  10/10     hard to spell, positive tone
+meetmates.org                  10/10     hard to spell, positive tone
+meetfolks.net                  10/10     hard to spell, positive tone
+meetfolks.org                  10/10     hard to spell, positive tone
+meetsouls.net                  10/10     hard to spell, positive tone
+meetsouls.org                  10/10     hard to spell, positive tone
+meetpaths.net                  10/10     hard to spell, positive tone
+meetpaths.org                  10/10     hard to spell, positive tone
+meetspot.net                   10/10     hard to spell, positive tone
+meetsite.net                   10/10     hard to spell, positive tone
+meetsite.org                   10/10     hard to spell, positive tone
+meetweb.org                    10/10     hard to spell, positive tone
+meetties.net                   10/10     hard to spell, positive tone
+meetties.org                   10/10     hard to spell, positive tone
+meetpair.net                   10/10     hard to spell, positive tone
+meetpair.org                   10/10     hard to spell, positive tone
+meettwo.net                    10/10     hard to spell, positive tone
+meettwo.org                    10/10     hard to spell, positive tone
+meetwave.net                   10/10     hard to spell, positive tone
+meetflow.net                   10/10     hard to spell, positive tone
+meetspark.net                  10/10     hard to spell, positive tone
+meetspark.org                  10/10     hard to spell, positive tone
+meetglow.net                   10/10     hard to spell, positive tone
+meetglow.org                   10/10     hard to spell, positive tone
+meetlight.net                  10/10     hard to spell, positive tone
+meetlight.org                  10/10     hard to spell, positive tone
+meetwings.com                  10/10     hard to spell, positive tone
+meetwings.net                  10/10     hard to spell, positive tone
+meetwings.org                  10/10     hard to spell, positive tone
+meethope.net                   10/10     hard to spell, positive tone
+meetherpes.net                 10/10     hard to spell, positive tone
+meetherpes.org                 10/10     hard to spell, positive tone
+meethsv.net                    10/10     hard to spell, positive tone
+meethsv.org                    10/10     hard to spell, positive tone
+meetaids.com                   10/10     hard to spell, positive tone
+meetaids.net                   10/10     hard to spell, positive tone
+meetaids.org                   10/10     hard to spell, positive tone
+findsingles.org                10/10     well-balanced
+findhearts.net                 10/10     positive tone
+findhearts.org                 10/10     positive tone
+findcircle.net                 10/10     positive tone
+findcircle.org                 10/10     positive tone
+findconnect.net                10/10     positive tone
+findlink.org                   10/10     well-balanced
+findbonds.net                  10/10     positive tone
+findmates.com                  10/10     well-balanced
+findmates.net                  10/10     well-balanced
+findmates.org                  10/10     well-balanced
+findfolks.org                  10/10     well-balanced
+findsouls.com                  10/10     positive tone
+findsouls.net                  10/10     positive tone
+findsouls.org                  10/10     positive tone
+findpaths.net                  10/10     well-balanced
+findpaths.org                  10/10     well-balanced
+findzone.org                   10/10     well-balanced
+findspot.net                   10/10     well-balanced
+findspot.org                   10/10     well-balanced
+findsite.com                   10/10     well-balanced
+findweb.org                    10/10     well-balanced
+findties.net                   10/10     well-balanced
+findties.org                   10/10     well-balanced
+findpair.net                   10/10     well-balanced
+findtwo.net                    10/10     well-balanced
+findtwo.org                    10/10     well-balanced
+findwave.net                   10/10     well-balanced
+findwave.org                   10/10     well-balanced
+findspark.net                  10/10     positive tone
+findspark.org                  10/10     positive tone
+findglow.net                   10/10     positive tone
+findglow.org                   10/10     positive tone
+findwings.org                  10/10     positive tone
+findherpes.org                 10/10     well-balanced
+findhsv.com                    10/10     well-balanced
+findhsv.net                    10/10     well-balanced
+findhsv.org                    10/10     well-balanced
+findaids.net                   10/10     well-balanced
+findaids.org                   10/10     well-balanced
+datesingles.org                10/10     positive tone
+datehearts.net                 10/10     positive tone
+datehearts.org                 10/10     positive tone
+dateconnect.net                10/10     positive tone
+dateconnect.org                10/10     positive tone
+datematch.com                  10/10     positive tone
+datematch.net                  10/10     positive tone
+datelink.org                   10/10     positive tone
+datebonds.com                  10/10     positive tone
+datebonds.net                  10/10     positive tone
+datebonds.org                  10/10     positive tone
+datefolks.net                  10/10     positive tone
+datefolks.org                  10/10     positive tone
+datefriends.org                10/10     positive tone
+datesouls.com                  10/10     positive tone
+datesouls.net                  10/10     positive tone
+datesouls.org                  10/10     positive tone
+datepaths.com                  10/10     positive tone
+datepaths.net                  10/10     positive tone
+datepaths.org                  10/10     positive tone
+datesite.com                   10/10     positive tone
+dateweb.net                    10/10     positive tone
+dateweb.org                    10/10     positive tone
+dateties.com                   10/10     positive tone
+dateties.net                   10/10     positive tone
+dateties.org                   10/10     positive tone
+datepair.net                   10/10     positive tone
+datepair.org                   10/10     positive tone
+datetwo.com                    10/10     positive tone
+datetwo.net                    10/10     positive tone
+datetwo.org                    10/10     positive tone
+datewave.org                   10/10     positive tone
+dateflow.net                   10/10     positive tone
+dateflow.org                   10/10     positive tone
+datespark.net                  10/10     positive tone
+datespark.org                  10/10     positive tone
+dateglow.net                   10/10     positive tone
+dateglow.org                   10/10     positive tone
+datelight.net                  10/10     positive tone
+datelight.org                  10/10     positive tone
+datewings.com                  10/10     positive tone
+datewings.net                  10/10     positive tone
+datewings.org                  10/10     positive tone
+datehope.net                   10/10     positive tone
+datehope.org                   10/10     positive tone
+dateherpes.net                 10/10     positive tone
+dateherpes.org                 10/10     positive tone
+datehsv.com                    10/10     positive tone
+datehsv.net                    10/10     positive tone
+datehsv.org                    10/10     positive tone
+dateaids.com                   10/10     positive tone
+dateaids.net                   10/10     positive tone
+dateaids.org                   10/10     positive tone
+truesingles.org                10/10     positive tone
+truematch.com                  10/10     positive tone
+truebonds.org                  10/10     positive tone
+truemates.net                  10/10     positive tone
+truesouls.net                  10/10     positive tone
+truesouls.org                  10/10     positive tone
+trueties.net                   10/10     positive tone
+truetwo.com                    10/10     positive tone
+truetwo.net                    10/10     positive tone
+truetwo.org                    10/10     positive tone
+truespark.org                  10/10     positive tone
+realhearts.net                 10/10     positive tone
+realhearts.org                 10/10     positive tone
+realmatch.net                  10/10     positive tone
+realbonds.net                  10/10     positive tone
+realbonds.org                  10/10     positive tone
+realmates.org                  10/10     positive tone
+realsouls.net                  10/10     positive tone
+realsouls.org                  10/10     positive tone
+realpair.net                   10/10     positive tone
+realpair.org                   10/10     positive tone
+realtwo.net                    10/10     positive tone
+realtwo.org                    10/10     positive tone
+realspark.net                  10/10     positive tone
+safesingles.net                10/10     well-balanced
+safesingles.org                10/10     well-balanced
+safehearts.net                 10/10     positive tone
+safematch.net                  10/10     well-balanced
+safebonds.com                  10/10     positive tone
+safebonds.net                  10/10     positive tone
+safemates.net                  10/10     well-balanced
+safemates.org                  10/10     well-balanced
+safesouls.net                  10/10     positive tone
+safesouls.org                  10/10     positive tone
+safetwo.net                    10/10     well-balanced
+safetwo.org                    10/10     well-balanced
+safespark.net                  10/10     positive tone
+safespark.org                  10/10     positive tone
+hopesingles.net                10/10     positive tone
+hopesingles.org                10/10     positive tone
+hopehearts.com                 10/10     positive tone
+hopehearts.net                 10/10     positive tone
+hopeconnect.net                10/10     positive tone
+hopematch.net                  10/10     positive tone
+hopebonds.net                  10/10     positive tone
+hopebonds.org                  10/10     positive tone
+hopemates.net                  10/10     positive tone
+hopesouls.com                  10/10     positive tone
+hopesouls.net                  10/10     positive tone
+hopesouls.org                  10/10     positive tone
+hopeties.com                   10/10     positive tone
+hopeties.net                   10/10     positive tone
+hopeties.org                   10/10     positive tone
+hopepair.net                   10/10     positive tone
+hopepair.org                   10/10     positive tone
+hopetwo.net                    10/10     positive tone
+hopetwo.org                    10/10     positive tone
+hopespark.net                  10/10     positive tone
+caresingles.net                10/10     well-balanced
+caresingles.org                10/10     well-balanced
+carebonds.net                  10/10     positive tone
+carebonds.org                  10/10     positive tone
+caremates.net                  10/10     well-balanced
+carefolks.net                  10/10     well-balanced
+carefolks.org                  10/10     well-balanced
+carefriends.net                10/10     positive tone
+caresouls.com                  10/10     positive tone
+caresouls.net                  10/10     positive tone
+caresouls.org                  10/10     positive tone
+careties.net                   10/10     well-balanced
+careties.org                   10/10     well-balanced
+carepair.net                   10/10     well-balanced
+caretwo.net                    10/10     well-balanced
+caretwo.org                    10/10     well-balanced
+carewave.net                   10/10     well-balanced
+carewave.org                   10/10     well-balanced
+carespark.net                  10/10     positive tone
+carespark.org                  10/10     positive tone
+careglow.net                   10/10     positive tone
+careglow.org                   10/10     positive tone
+carelight.org                  10/10     positive tone
+carewings.org                  10/10     positive tone
+carehope.net                   10/10     positive tone
+careherpes.com                 10/10     well-balanced
+careherpes.net                 10/10     well-balanced
+careherpes.org                 10/10     well-balanced
+carehsv.com                    10/10     well-balanced
+carehsv.net                    10/10     well-balanced
+carehsv.org                    10/10     well-balanced
+careaids.net                   10/10     well-balanced
+careaids.org                   10/10     well-balanced
+opensingles.net                10/10     well-balanced
+opensingles.org                10/10     well-balanced
+openmatch.org                  10/10     well-balanced
+openbonds.net                  10/10     positive tone
+openbonds.org                  10/10     positive tone
+openmates.net                  10/10     well-balanced
+openpair.net                   10/10     well-balanced
+opentwo.net                    10/10     well-balanced
+opentwo.org                    10/10     well-balanced
+freehearts.net                 10/10     hard to spell, positive tone
+freeconnect.org                10/10     hard to spell, positive tone
+freebonds.net                  10/10     hard to spell, positive tone
+freebonds.org                  10/10     hard to spell, positive tone
+freespark.net                  10/10     hard to spell, positive tone
+freespark.org                  10/10     hard to spell, positive tone
+clearsingles.net               10/10     well-balanced
+clearsingles.org               10/10     well-balanced
+clearhearts.net                10/10     positive tone
+clearhearts.org                10/10     positive tone
+clearconnect.com               10/10     positive tone
+clearbonds.com                 10/10     positive tone
+clearbonds.net                 10/10     positive tone
+clearbonds.org                 10/10     positive tone
+clearmates.net                 10/10     well-balanced
+clearmates.org                 10/10     well-balanced
+clearsouls.net                 10/10     positive tone
+clearsouls.org                 10/10     positive tone
+clearties.net                  10/10     well-balanced
+clearties.org                  10/10     well-balanced
+clearpair.net                  10/10     well-balanced
+clearpair.org                  10/10     well-balanced
+cleartwo.net                   10/10     well-balanced
+cleartwo.org                   10/10     well-balanced
+freshsingles.net               10/10     well-balanced
+freshsingles.org               10/10     well-balanced
+freshhearts.net                10/10     positive tone
+freshhearts.org                10/10     positive tone
+freshmatch.net                 10/10     well-balanced
+freshbonds.net                 10/10     positive tone
+freshbonds.org                 10/10     positive tone
+freshmates.net                 10/10     well-balanced
+freshmates.org                 10/10     well-balanced
+freshsouls.net                 10/10     positive tone
+freshsouls.org                 10/10     positive tone
+freshties.net                  10/10     well-balanced
+freshties.org                  10/10     well-balanced
+freshpair.org                  10/10     well-balanced
+freshtwo.net                   10/10     well-balanced
+freshtwo.org                   10/10     well-balanced
+freshspark.net                 10/10     positive tone
+freshspark.org                 10/10     positive tone
+softsingles.com                10/10     well-balanced
+softsingles.net                10/10     well-balanced
+softsingles.org                10/10     well-balanced
+softhearts.net                 10/10     positive tone
+softbonds.net                  10/10     positive tone
+softbonds.org                  10/10     positive tone
+softsouls.net                  10/10     positive tone
+softsouls.org                  10/10     positive tone
+softties.net                   10/10     well-balanced
+softties.org                   10/10     well-balanced
+softpair.net                   10/10     well-balanced
+softpair.org                   10/10     well-balanced
+softtwo.net                    10/10     well-balanced
+softtwo.org                    10/10     well-balanced
+softspark.net                  10/10     positive tone
+calmsingles.com                10/10     well-balanced
+calmsingles.net                10/10     well-balanced
+calmsingles.org                10/10     well-balanced
+calmconnect.net                10/10     positive tone
+calmmatch.com                  10/10     well-balanced
+calmmatch.net                  10/10     well-balanced
+calmmatch.org                  10/10     well-balanced
+calmbonds.com                  10/10     positive tone
+calmbonds.net                  10/10     positive tone
+calmbonds.org                  10/10     positive tone
+calmmates.com                  10/10     well-balanced
+calmmates.net                  10/10     well-balanced
+calmmates.org                  10/10     well-balanced
+calmsouls.net                  10/10     positive tone
+calmsouls.org                  10/10     positive tone
+calmties.net                   10/10     well-balanced
+calmties.org                   10/10     well-balanced
+calmpair.com                   10/10     well-balanced
+calmpair.net                   10/10     well-balanced
+calmpair.org                   10/10     well-balanced
+calmtwo.com                    10/10     well-balanced
+calmtwo.net                    10/10     well-balanced
+calmtwo.org                    10/10     well-balanced
+calmspark.net                  10/10     positive tone
+puresingles.org                10/10     well-balanced
+purehearts.net                 10/10     positive tone
+purematch.com                  10/10     well-balanced
+purematch.net                  10/10     well-balanced
+purematch.org                  10/10     well-balanced
+purebonds.net                  10/10     positive tone
+purebonds.org                  10/10     positive tone
+puremates.com                  10/10     well-balanced
+puremates.net                  10/10     well-balanced
+puremates.org                  10/10     well-balanced
+pureties.com                   10/10     well-balanced
+pureties.net                   10/10     well-balanced
+pureties.org                   10/10     well-balanced
+purepair.net                   10/10     well-balanced
+purepair.org                   10/10     well-balanced
+puretwo.net                    10/10     well-balanced
+puretwo.org                    10/10     well-balanced
+purespark.net                  10/10     positive tone
+noblesingles.net               10/10     well-balanced
+noblesingles.org               10/10     well-balanced
+nobleconnect.org               10/10     positive tone
+noblematch.org                 10/10     well-balanced
+noblebonds.net                 10/10     positive tone
+noblebonds.org                 10/10     positive tone
+noblemates.net                 10/10     well-balanced
+noblemates.org                 10/10     well-balanced
+noblesouls.net                 10/10     positive tone
+noblesouls.org                 10/10     positive tone
+nobleties.net                  10/10     well-balanced
+nobleties.org                  10/10     well-balanced
+noblepair.net                  10/10     well-balanced
+noblepair.org                  10/10     well-balanced
+nobletwo.com                   10/10     well-balanced
+nobletwo.net                   10/10     well-balanced
+nobletwo.org                   10/10     well-balanced
+noblespark.org                 10/10     positive tone
+proudsingles.com               10/10     well-balanced
+proudsingles.net               10/10     well-balanced
+proudsingles.org               10/10     well-balanced
+proudhearts.net                10/10     positive tone
+proudmatch.com                 10/10     well-balanced
+proudmatch.net                 10/10     well-balanced
+proudmatch.org                 10/10     well-balanced
+proudbonds.com                 10/10     positive tone
+proudbonds.net                 10/10     positive tone
+proudbonds.org                 10/10     positive tone
+proudmates.com                 10/10     well-balanced
+proudmates.net                 10/10     well-balanced
+proudmates.org                 10/10     well-balanced
+proudsouls.net                 10/10     positive tone
+proudsouls.org                 10/10     positive tone
+proudties.com                  10/10     well-balanced
+proudties.net                  10/10     well-balanced
+proudties.org                  10/10     well-balanced
+proudpair.net                  10/10     well-balanced
+proudpair.org                  10/10     well-balanced
+proudtwo.com                   10/10     well-balanced
+proudtwo.net                   10/10     well-balanced
+proudtwo.org                   10/10     well-balanced
+proudspark.net                 10/10     positive tone
+proudspark.org                 10/10     positive tone
+suresingles.com                10/10     well-balanced
+suresingles.net                10/10     well-balanced
+suresingles.org                10/10     well-balanced
+surehearts.net                 10/10     positive tone
+surematch.com                  10/10     well-balanced
+surematch.net                  10/10     well-balanced
+surematch.org                  10/10     well-balanced
+surebonds.net                  10/10     positive tone
+surebonds.org                  10/10     positive tone
+suremates.net                  10/10     well-balanced
+suremates.org                  10/10     well-balanced
+suresouls.com                  10/10     positive tone
+suresouls.net                  10/10     positive tone
+suresouls.org                  10/10     positive tone
+surepair.com                   10/10     well-balanced
+surepair.net                   10/10     well-balanced
+surepair.org                   10/10     well-balanced
+suretwo.net                    10/10     well-balanced
+suretwo.org                    10/10     well-balanced
+surespark.net                  10/10     positive tone
+surespark.org                  10/10     positive tone
+deepsingles.net                10/10     hard to spell, positive tone
+deepsingles.org                10/10     hard to spell, positive tone
+deephearts.net                 10/10     hard to spell, positive tone
+deephearts.org                 10/10     hard to spell, positive tone
+deepconnect.org                10/10     hard to spell, positive tone
+deepmatch.org                  10/10     hard to spell, positive tone
+deeplink.net                   10/10     hard to spell, positive tone
+deeplink.org                   10/10     hard to spell, positive tone
+deepbonds.net                  10/10     hard to spell, positive tone
+deepmates.net                  10/10     hard to spell, positive tone
+deepmates.org                  10/10     hard to spell, positive tone
+deepfolks.com                  10/10     hard to spell, positive tone
+deepfolks.net                  10/10     hard to spell, positive tone
+deepfolks.org                  10/10     hard to spell, positive tone
+deepfriends.net                10/10     hard to spell, positive tone
+deepfriends.org                10/10     hard to spell, positive tone
+deepsouls.net                  10/10     hard to spell, positive tone
+deeppaths.net                  10/10     hard to spell, positive tone
+deeppaths.org                  10/10     hard to spell, positive tone
+deepzone.org                   10/10     hard to spell, positive tone
+deephub.org                    10/10     hard to spell, positive tone
+deepspot.net                   10/10     hard to spell, positive tone
+deepsite.com                   10/10     hard to spell, positive tone
+deepsite.net                   10/10     hard to spell, positive tone
+deepties.net                   10/10     hard to spell, positive tone
+deepties.org                   10/10     hard to spell, positive tone
+deeppair.net                   10/10     hard to spell, positive tone
+deeppair.org                   10/10     hard to spell, positive tone
+deeptwo.net                    10/10     hard to spell, positive tone
+deeptwo.org                    10/10     hard to spell, positive tone
+deepflow.net                   10/10     hard to spell, positive tone
+deepspark.com                  10/10     hard to spell, positive tone
+deepspark.org                  10/10     hard to spell, positive tone
+deepglow.net                   10/10     hard to spell, positive tone
+deepglow.org                   10/10     hard to spell, positive tone
+deepwings.net                  10/10     hard to spell, positive tone
+deepwings.org                  10/10     hard to spell, positive tone
+deephope.com                   10/10     hard to spell, positive tone
+deephope.net                   10/10     hard to spell, positive tone
+deepherpes.com                 10/10     hard to spell, positive tone
+deepherpes.net                 10/10     hard to spell, positive tone
+deepherpes.org                 10/10     hard to spell, positive tone
+deephsv.com                    10/10     hard to spell, positive tone
+deephsv.net                    10/10     hard to spell, positive tone
+deephsv.org                    10/10     hard to spell, positive tone
+deepaids.com                   10/10     hard to spell, positive tone
+deepaids.net                   10/10     hard to spell, positive tone
+deepaids.org                   10/10     hard to spell, positive tone
+richsingles.com                10/10     positive tone
+richsingles.net                10/10     positive tone
+richsingles.org                10/10     positive tone
+richhearts.org                 10/10     positive tone
+richconnect.com                10/10     positive tone
+richconnect.org                10/10     positive tone
+richmatch.com                  10/10     positive tone
+richbonds.com                  10/10     positive tone
+richbonds.net                  10/10     positive tone
+richbonds.org                  10/10     positive tone
+richmates.net                  10/10     positive tone
+richmates.org                  10/10     positive tone
+richsouls.net                  10/10     positive tone
+richsouls.org                  10/10     positive tone
+richties.net                   10/10     positive tone
+richties.org                   10/10     positive tone
+richpair.net                   10/10     positive tone
+richpair.org                   10/10     positive tone
+richtwo.com                    10/10     positive tone
+richtwo.net                    10/10     positive tone
+richtwo.org                    10/10     positive tone
+richspark.net                  10/10     positive tone
+richspark.org                  10/10     positive tone
+primesingles.net               10/10     positive tone
+primehearts.net                10/10     positive tone
+primehearts.org                10/10     positive tone
+primematch.org                 10/10     positive tone
+primebonds.net                 10/10     positive tone
+primebonds.org                 10/10     positive tone
+primemates.net                 10/10     positive tone
+primemates.org                 10/10     positive tone
+primesouls.net                 10/10     positive tone
+primesouls.org                 10/10     positive tone
+primeties.net                  10/10     positive tone
+primeties.org                  10/10     positive tone
+primepair.net                  10/10     positive tone
+primepair.org                  10/10     positive tone
+primetwo.net                   10/10     positive tone
+primetwo.org                   10/10     positive tone
+elitehearts.net                10/10     positive tone
+eliteconnect.com               10/10     positive tone
+elitematch.org                 10/10     positive tone
+elitebonds.net                 10/10     positive tone
+elitebonds.org                 10/10     positive tone
+elitemates.net                 10/10     positive tone
+elitemates.org                 10/10     positive tone
+elitesouls.net                 10/10     positive tone
+elitesouls.org                 10/10     positive tone
+eliteties.org                  10/10     positive tone
+elitepair.net                  10/10     positive tone
+elitepair.org                  10/10     positive tone
+elitetwo.net                   10/10     positive tone
+elitetwo.org                   10/10     positive tone
+elitespark.net                 10/10     positive tone
+elitespark.org                 10/10     positive tone
+bestsingles.net                10/10     positive tone
+besthearts.net                 10/10     positive tone
+bestconnect.net                10/10     positive tone
+bestmatch.com                  10/10     positive tone
+bestmatch.net                  10/10     positive tone
+bestbonds.net                  10/10     positive tone
+bestbonds.org                  10/10     positive tone
+bestmates.net                  10/10     positive tone
+bestsouls.net                  10/10     positive tone
+bestsouls.org                  10/10     positive tone
+bestties.net                   10/10     positive tone
+bestties.org                   10/10     positive tone
+bestpair.net                   10/10     positive tone
+besttwo.net                    10/10     positive tone
+besttwo.org                    10/10     positive tone
+bestspark.net                  10/10     positive tone
+bestspark.org                  10/10     positive tone
+topsingles.net                 10/10     positive tone
+topsingles.org                 10/10     positive tone
+tophearts.net                  10/10     positive tone
+tophearts.org                  10/10     positive tone
+topbonds.net                   10/10     positive tone
+topbonds.org                   10/10     positive tone
+topmates.com                   10/10     positive tone
+topmates.net                   10/10     positive tone
+topmates.org                   10/10     positive tone
+topsouls.net                   10/10     positive tone
+topsouls.org                   10/10     positive tone
+topties.org                    10/10     positive tone
+toppair.org                    10/10     positive tone
+toptwo.org                     10/10     positive tone
+topspark.net                   10/10     positive tone
+firstsingles.net               10/10     positive tone
+firstsingles.org               10/10     positive tone
+firsthearts.net                10/10     positive tone
+firsthearts.org                10/10     positive tone
+firstmatch.net                 10/10     positive tone
+firstbonds.net                 10/10     positive tone
+firstbonds.org                 10/10     positive tone
+firstmates.org                 10/10     positive tone
+firstsouls.net                 10/10     positive tone
+firstsouls.org                 10/10     positive tone
+firstties.com                  10/10     positive tone
+firstties.net                  10/10     positive tone
+firstties.org                  10/10     positive tone
+firstpair.net                  10/10     positive tone
+firstpair.org                  10/10     positive tone
+firstspark.com                 10/10     positive tone
+sharesingles.com               10/10     positive tone
+sharesingles.net               10/10     positive tone
+sharesingles.org               10/10     positive tone
+sharehearts.net                10/10     positive tone
+sharecircle.com                10/10     positive tone
+sharecircle.net                10/10     positive tone
+shareconnect.net               10/10     positive tone
+sharematch.net                 10/10     positive tone
+sharematch.org                 10/10     positive tone
+sharelink.com                  10/10     positive tone
+sharelink.org                  10/10     positive tone
+sharebonds.net                 10/10     positive tone
+sharebonds.org                 10/10     positive tone
+sharemates.org                 10/10     positive tone
+sharefolks.net                 10/10     positive tone
+sharefolks.org                 10/10     positive tone
+sharefriends.org               10/10     positive tone
+sharesouls.net                 10/10     positive tone
+sharesouls.org                 10/10     positive tone
+sharepaths.net                 10/10     positive tone
+sharepaths.org                 10/10     positive tone
+sharespot.net                  10/10     positive tone
+sharesite.com                  10/10     positive tone
+shareweb.net                   10/10     positive tone
+shareties.net                  10/10     positive tone
+shareties.org                  10/10     positive tone
+sharepair.net                  10/10     positive tone
+sharetwo.net                   10/10     positive tone
+sharetwo.org                   10/10     positive tone
+shareglow.net                  10/10     positive tone
+sharelight.net                 10/10     positive tone
+sharewings.net                 10/10     positive tone
+sharewings.org                 10/10     positive tone
+shareherpes.com                10/10     positive tone
+shareherpes.net                10/10     positive tone
+shareherpes.org                10/10     positive tone
+sharehsv.com                   10/10     positive tone
+sharehsv.net                   10/10     positive tone
+sharehsv.org                   10/10     positive tone
+shareaids.com                  10/10     positive tone
+shareaids.net                  10/10     positive tone
+shareaids.org                  10/10     positive tone
+connectsingles.net             10/10     positive tone
+connectsingles.org             10/10     positive tone
+connecthearts.org              10/10     positive tone
+connectcircle.net              10/10     positive tone
+connectconnect.net             10/10     positive tone
+connectconnect.org             10/10     positive tone
+connectmatch.net               10/10     positive tone
+connectmatch.org               10/10     positive tone
+connectbonds.com               10/10     positive tone
+connectbonds.net               10/10     positive tone
+connectbonds.org               10/10     positive tone
+connectmates.net               10/10     positive tone
+connectmates.org               10/10     positive tone
+connectfolks.net               10/10     positive tone
+connectfolks.org               10/10     positive tone
+connectfriends.net             10/10     positive tone
+connectsouls.net               10/10     positive tone
+connectsouls.org               10/10     positive tone
+connectpaths.net               10/10     positive tone
+connectpaths.org               10/10     positive tone
+connecthub.net                 10/10     positive tone
+connectsite.net                10/10     positive tone
+connectsite.org                10/10     positive tone
+connectties.net                10/10     positive tone
+connectties.org                10/10     positive tone
+connectpair.net                10/10     positive tone
+connectpair.org                10/10     positive tone
+connecttwo.net                 10/10     positive tone
+connectwave.net                10/10     positive tone
+connectspark.net               10/10     positive tone
+connectspark.org               10/10     positive tone
+connectglow.net                10/10     positive tone
+connectglow.org                10/10     positive tone
+connectlight.net               10/10     positive tone
+connectlight.org               10/10     positive tone
+connectwings.com               10/10     positive tone
+connectwings.net               10/10     positive tone
+connectwings.org               10/10     positive tone
+connectherpes.com              10/10     positive tone
+connectherpes.net              10/10     positive tone
+connectherpes.org              10/10     positive tone
+connecthsv.net                 10/10     positive tone
+connecthsv.org                 10/10     positive tone
+connectaids.com                10/10     positive tone
+connectaids.net                10/10     positive tone
+connectaids.org                10/10     positive tone
+connectionsingles.net          10/10     slightly long, positive tone
+connectionsingles.org          10/10     slightly long, positive tone
+connectionhearts.com           10/10     slightly long, positive tone
+connectionhearts.net           10/10     slightly long, positive tone
+connectionhearts.org           10/10     slightly long, positive tone
+connectioncircle.net           10/10     slightly long, positive tone
+connectionconnect.net          10/10     slightly long, positive tone
+connectionconnect.org          10/10     slightly long, positive tone
+connectionmatch.net            10/10     positive tone
+connectionmatch.org            10/10     positive tone
+connectionlink.org             10/10     positive tone
+connectionbonds.com            10/10     positive tone
+connectionbonds.net            10/10     positive tone
+connectionbonds.org            10/10     positive tone
+connectionmates.com            10/10     positive tone
+connectionmates.net            10/10     positive tone
+connectionmates.org            10/10     positive tone
+connectionfolks.com            10/10     positive tone
+connectionfolks.net            10/10     positive tone
+connectionfolks.org            10/10     positive tone
+connectionfriends.com          10/10     slightly long, positive tone
+connectionfriends.net          10/10     slightly long, positive tone
+connectionfriends.org          10/10     slightly long, positive tone
+connectionsouls.com            10/10     positive tone
+connectionsouls.net            10/10     positive tone
+connectionsouls.org            10/10     positive tone
+connectionpaths.com            10/10     positive tone
+connectionpaths.net            10/10     positive tone
+connectionpaths.org            10/10     positive tone
+connectionzone.com             10/10     positive tone
+connectionzone.net             10/10     positive tone
+connectionzone.org             10/10     positive tone
+connectionspot.net             10/10     positive tone
+connectionspot.org             10/10     positive tone
+connectionsite.net             10/10     positive tone
+connectionsite.org             10/10     positive tone
+connectionweb.org              10/10     positive tone
+connectionties.com             10/10     positive tone
+connectionties.net             10/10     positive tone
+connectionties.org             10/10     positive tone
+connectionpair.com             10/10     positive tone
+connectionpair.net             10/10     positive tone
+connectionpair.org             10/10     positive tone
+connectiontwo.com              10/10     positive tone
+connectiontwo.net              10/10     positive tone
+connectiontwo.org              10/10     positive tone
+connectionwave.org             10/10     positive tone
+connectionflow.net             10/10     positive tone
+connectionspark.net            10/10     positive tone
+connectionspark.org            10/10     positive tone
+connectionglow.net             10/10     positive tone
+connectionglow.org             10/10     positive tone
+connectionlight.com            10/10     positive tone
+connectionlight.net            10/10     positive tone
+connectionlight.org            10/10     positive tone
+connectionwings.com            10/10     positive tone
+connectionwings.net            10/10     positive tone
+connectionwings.org            10/10     positive tone
+connectionhope.net             10/10     positive tone
+connectionhope.org             10/10     positive tone
+connectionherpes.com           10/10     slightly long, positive tone
+connectionherpes.net           10/10     slightly long, positive tone
+connectionherpes.org           10/10     slightly long, positive tone
+connectionhsv.com              10/10     positive tone
+connectionhsv.net              10/10     positive tone
+connectionhsv.org              10/10     positive tone
+connectionaids.com             10/10     positive tone
+connectionaids.net             10/10     positive tone
+connectionaids.org             10/10     positive tone
+herpessingles.net              10/10     well-balanced
+herpeshearts.com               10/10     positive tone
+herpeshearts.net               10/10     positive tone
+herpeshearts.org               10/10     positive tone
+herpesconnect.com              10/10     positive tone
+herpesconnect.net              10/10     positive tone
+herpesconnect.org              10/10     positive tone
+herpesmatch.net                10/10     well-balanced
+herpesmatch.org                10/10     well-balanced
+herpesbonds.com                10/10     positive tone
+herpesbonds.net                10/10     positive tone
+herpesbonds.org                10/10     positive tone
+herpesmates.com                10/10     well-balanced
+herpesmates.net                10/10     well-balanced
+herpesmates.org                10/10     well-balanced
+herpessouls.com                10/10     positive tone
+herpessouls.net                10/10     positive tone
+herpessouls.org                10/10     positive tone
+herpesties.com                 10/10     well-balanced
+herpesties.net                 10/10     well-balanced
+herpesties.org                 10/10     well-balanced
+herpespair.com                 10/10     well-balanced
+herpespair.net                 10/10     well-balanced
+herpespair.org                 10/10     well-balanced
+herpestwo.com                  10/10     well-balanced
+herpestwo.net                  10/10     well-balanced
+herpestwo.org                  10/10     well-balanced
+herpesspark.com                10/10     positive tone
+herpesspark.net                10/10     positive tone
+herpesspark.org                10/10     positive tone
+hsvhearts.com                  10/10     positive tone
+hsvhearts.net                  10/10     positive tone
+hsvhearts.org                  10/10     positive tone
+hsvconnect.com                 10/10     positive tone
+hsvconnect.net                 10/10     positive tone
+hsvconnect.org                 10/10     positive tone
+hsvmatch.com                   10/10     well-balanced
+hsvmatch.net                   10/10     well-balanced
+hsvmatch.org                   10/10     well-balanced
+hsvbonds.com                   10/10     positive tone
+hsvbonds.net                   10/10     positive tone
+hsvbonds.org                   10/10     positive tone
+hsvmates.net                   10/10     well-balanced
+hsvsouls.com                   10/10     positive tone
+hsvsouls.net                   10/10     positive tone
+hsvsouls.org                   10/10     positive tone
+hsvties.com                    10/10     well-balanced
+hsvties.net                    10/10     well-balanced
+hsvties.org                    10/10     well-balanced
+hsvpair.com                    10/10     well-balanced
+hsvpair.net                    10/10     well-balanced
+hsvpair.org                    10/10     well-balanced
+hsvtwo.com                     10/10     well-balanced
+hsvtwo.net                     10/10     well-balanced
+hsvtwo.org                     10/10     well-balanced
+hsvspark.com                   10/10     positive tone
+hsvspark.net                   10/10     positive tone
+hsvspark.org                   10/10     positive tone
+aidssingles.net                10/10     well-balanced
+aidssingles.org                10/10     well-balanced
+aidshearts.net                 10/10     positive tone
+aidshearts.org                 10/10     positive tone
+aidsconnect.org                10/10     positive tone
+aidsmatch.com                  10/10     well-balanced
+aidsmatch.net                  10/10     well-balanced
+aidsmatch.org                  10/10     well-balanced
+aidsbonds.com                  10/10     positive tone
+aidsbonds.net                  10/10     positive tone
+aidsbonds.org                  10/10     positive tone
+aidsmates.com                  10/10     well-balanced
+aidsmates.net                  10/10     well-balanced
+aidsmates.org                  10/10     well-balanced
+aidssouls.com                  10/10     positive tone
+aidssouls.net                  10/10     positive tone
+aidssouls.org                  10/10     positive tone
+aidsties.com                   10/10     well-balanced
+aidsties.net                   10/10     well-balanced
+aidsties.org                   10/10     well-balanced
+aidspair.com                   10/10     well-balanced
+aidspair.net                   10/10     well-balanced
+aidspair.org                   10/10     well-balanced
+aidstwo.com                    10/10     well-balanced
+aidstwo.net                    10/10     well-balanced
+aidstwo.org                    10/10     well-balanced
+aidsspark.com                  10/10     positive tone
+aidsspark.net                  10/10     positive tone
+aidsspark.org                  10/10     positive tone
+oursingles.net                 10/10     well-balanced
+oursingles.org                 10/10     well-balanced
+ourhearts.net                  10/10     positive tone
+ourconnect.net                 10/10     positive tone
+ourconnect.org                 10/10     positive tone
+ourmatch.org                   10/10     well-balanced
+ourbonds.net                   10/10     positive tone
+ourmates.net                   10/10     well-balanced
+ourmates.org                   10/10     well-balanced
+ourties.net                    10/10     well-balanced
+ourpair.net                    10/10     well-balanced
+ourpair.org                    10/10     well-balanced
+ourtwo.net                     10/10     well-balanced
+ourtwo.org                     10/10     well-balanced
+ourspark.net                   10/10     positive tone
+ourspark.org                   10/10     positive tone
+yoursingles.net                10/10     well-balanced
+yoursingles.org                10/10     well-balanced
+yourhearts.net                 10/10     positive tone
+yourhearts.org                 10/10     positive tone
+yourconnect.net                10/10     positive tone
+yourbonds.net                  10/10     positive tone
+yourbonds.org                  10/10     positive tone
+yourmates.net                  10/10     well-balanced
+yourmates.org                  10/10     well-balanced
+yoursouls.net                  10/10     positive tone
+yoursouls.org                  10/10     positive tone
+yourties.net                   10/10     well-balanced
+yourties.org                   10/10     well-balanced
+yourpair.net                   10/10     well-balanced
+yourpair.org                   10/10     well-balanced
+yourtwo.net                    10/10     well-balanced
+yourtwo.org                    10/10     well-balanced
+yourspark.net                  10/10     positive tone
+freesingles.net                9/10     hard to spell
+freesingles.org                9/10     hard to spell
+freematch.org                  9/10     hard to spell
+freemates.net                  9/10     hard to spell
+freemates.org                  9/10     hard to spell
+freeties.net                   9/10     hard to spell
+freeties.org                   9/10     hard to spell
+freepair.net                   9/10     hard to spell
+freepair.org                   9/10     hard to spell
+freetwo.net                    9/10     hard to spell
+freetwo.org                    9/10     hard to spell

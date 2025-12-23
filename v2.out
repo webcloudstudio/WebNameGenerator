@@ -1,0 +1,1011 @@
+Loading word lists...
+Loaded 36 words from words_list1.txt (12 condition-related, 16 positive)
+Loaded 33 words from words_list2.txt (9 condition-related, 15 positive)
+Checking TLDs: com, net, org
+Generated 1836 domain combinations (filtered to condition-related only)
+Total combinations to check: 1836
+
+Checking domain availability...
+Checked 100/1836 domains...Checked 200/1836 domains...Checked 300/1836 domains...Checked 400/1836 domains...Checked 500/1836 domains...Checked 600/1836 domains...Checked 700/1836 domains...Checked 800/1836 domains...Checked 900/1836 domains...Checked 1000/1836 domains...Checked 1100/1836 domains...Checked 1200/1836 domains...Checked 1300/1836 domains...Checked 1400/1836 domains...Checked 1500/1836 domains...Checked 1600/1836 domains...Checked 1700/1836 domains...Checked 1800/1836 domains...
+Completed! Checked 1836 domains.
+
+================================================================================
+AVAILABLE DOMAINS: 995
+================================================================================
+Domain                         Rating   Notes
+--------------------------------------------------------------------------------
+meetcircle.org                 10/10     hard to spell, positive tone
+meetherpes.net                 10/10     hard to spell, positive tone
+meetherpes.org                 10/10     hard to spell, positive tone
+meethsv.net                    10/10     hard to spell, positive tone
+meethsv.org                    10/10     hard to spell, positive tone
+meetaids.com                   10/10     hard to spell, positive tone
+meetaids.net                   10/10     hard to spell, positive tone
+meetaids.org                   10/10     hard to spell, positive tone
+meetcommunity.net              10/10     hard to spell, positive tone
+meetcommunity.org              10/10     hard to spell, positive tone
+meetsupport.net                10/10     hard to spell, positive tone
+meetsupport.org                10/10     hard to spell, positive tone
+meetsafe.net                   10/10     hard to spell, positive tone
+meetsafe.org                   10/10     hard to spell, positive tone
+findcircle.net                 10/10     positive tone
+findcircle.org                 10/10     positive tone
+findzone.org                   10/10     well-balanced
+findherpes.org                 10/10     well-balanced
+findhsv.com                    10/10     well-balanced
+findhsv.net                    10/10     well-balanced
+findhsv.org                    10/10     well-balanced
+findaids.net                   10/10     well-balanced
+findaids.org                   10/10     well-balanced
+findcommunity.net              10/10     positive tone
+findsafe.net                   10/10     positive tone
+dateherpes.net                 10/10     positive tone
+dateherpes.org                 10/10     positive tone
+datehsv.com                    10/10     positive tone
+datehsv.net                    10/10     positive tone
+datehsv.org                    10/10     positive tone
+dateaids.com                   10/10     positive tone
+dateaids.net                   10/10     positive tone
+dateaids.org                   10/10     positive tone
+datecommunity.net              10/10     positive tone
+datesafe.com                   10/10     positive tone
+datesafe.net                   10/10     positive tone
+truesingles.org                10/10     positive tone
+truecircle.com                 10/10     positive tone
+truecircle.net                 10/10     positive tone
+truematch.com                  10/10     positive tone
+truelink.net                   10/10     positive tone
+truebonds.org                  10/10     positive tone
+truemates.net                  10/10     positive tone
+truefolks.net                  10/10     positive tone
+truefolks.org                  10/10     positive tone
+truesouls.net                  10/10     positive tone
+truesouls.org                  10/10     positive tone
+truepaths.org                  10/10     positive tone
+truehub.com                    10/10     positive tone
+truehub.net                    10/10     positive tone
+truehub.org                    10/10     positive tone
+truespot.net                   10/10     positive tone
+truespot.org                   10/10     positive tone
+truesite.net                   10/10     positive tone
+truesite.org                   10/10     positive tone
+trueties.net                   10/10     positive tone
+truetwo.com                    10/10     positive tone
+truetwo.net                    10/10     positive tone
+truetwo.org                    10/10     positive tone
+trueflow.net                   10/10     positive tone
+trueflow.org                   10/10     positive tone
+truespark.org                  10/10     positive tone
+trueglow.net                   10/10     positive tone
+trueglow.org                   10/10     positive tone
+truewings.net                  10/10     positive tone
+trueherpes.com                 10/10     positive tone
+trueherpes.net                 10/10     positive tone
+trueherpes.org                 10/10     positive tone
+truehsv.com                    10/10     positive tone
+truehsv.net                    10/10     positive tone
+truehsv.org                    10/10     positive tone
+trueaids.net                   10/10     positive tone
+trueaids.org                   10/10     positive tone
+truesafe.net                   10/10     positive tone
+realhearts.net                 10/10     positive tone
+realhearts.org                 10/10     positive tone
+realcircle.net                 10/10     positive tone
+realcircle.org                 10/10     positive tone
+realmatch.net                  10/10     positive tone
+reallink.net                   10/10     positive tone
+realbonds.net                  10/10     positive tone
+realbonds.org                  10/10     positive tone
+realmates.org                  10/10     positive tone
+realsouls.net                  10/10     positive tone
+realsouls.org                  10/10     positive tone
+realhub.org                    10/10     positive tone
+realspot.org                   10/10     positive tone
+realsite.net                   10/10     positive tone
+realsite.org                   10/10     positive tone
+realpair.net                   10/10     positive tone
+realpair.org                   10/10     positive tone
+realtwo.net                    10/10     positive tone
+realtwo.org                    10/10     positive tone
+realwave.org                   10/10     positive tone
+realflow.net                   10/10     positive tone
+realspark.net                  10/10     positive tone
+realglow.net                   10/10     positive tone
+realglow.org                   10/10     positive tone
+reallight.net                  10/10     positive tone
+reallight.org                  10/10     positive tone
+realwings.net                  10/10     positive tone
+realwings.org                  10/10     positive tone
+realherpes.com                 10/10     positive tone
+realherpes.net                 10/10     positive tone
+realherpes.org                 10/10     positive tone
+realhsv.com                    10/10     positive tone
+realhsv.net                    10/10     positive tone
+realhsv.org                    10/10     positive tone
+realaids.com                   10/10     positive tone
+realaids.net                   10/10     positive tone
+realaids.org                   10/10     positive tone
+realsupport.com                10/10     positive tone
+realsafe.net                   10/10     positive tone
+safesingles.net                10/10     positive tone
+safesingles.org                10/10     positive tone
+safehearts.net                 10/10     positive tone
+safematch.net                  10/10     positive tone
+safebonds.com                  10/10     positive tone
+safebonds.net                  10/10     positive tone
+safemates.net                  10/10     positive tone
+safemates.org                  10/10     positive tone
+safefolks.net                  10/10     positive tone
+safefolks.org                  10/10     positive tone
+safefriends.net                10/10     positive tone
+safefriends.org                10/10     positive tone
+safesouls.net                  10/10     positive tone
+safesouls.org                  10/10     positive tone
+safezone.org                   10/10     positive tone
+safetwo.net                    10/10     positive tone
+safetwo.org                    10/10     positive tone
+safewave.net                   10/10     positive tone
+safewave.org                   10/10     positive tone
+safeflow.net                   10/10     positive tone
+safespark.net                  10/10     positive tone
+safespark.org                  10/10     positive tone
+safeglow.net                   10/10     positive tone
+safeglow.org                   10/10     positive tone
+safewings.net                  10/10     positive tone
+safeherpes.com                 10/10     positive tone
+safeherpes.net                 10/10     positive tone
+safeherpes.org                 10/10     positive tone
+safehsv.com                    10/10     positive tone
+safehsv.net                    10/10     positive tone
+safehsv.org                    10/10     positive tone
+safeaids.net                   10/10     positive tone
+safeaids.org                   10/10     positive tone
+safesafe.net                   10/10     positive tone
+hopezone.org                   10/10     positive tone
+hopehub.org                    10/10     positive tone
+hopeherpes.com                 10/10     positive tone
+hopeherpes.net                 10/10     positive tone
+hopeherpes.org                 10/10     positive tone
+hopehsv.net                    10/10     positive tone
+hopehsv.org                    10/10     positive tone
+hopeaids.com                   10/10     positive tone
+hopeaids.net                   10/10     positive tone
+hopeaids.org                   10/10     positive tone
+hopesupport.net                10/10     positive tone
+hopesafe.com                   10/10     positive tone
+hopesafe.net                   10/10     positive tone
+hopesafe.org                   10/10     positive tone
+caresingles.net                10/10     well-balanced
+caresingles.org                10/10     well-balanced
+carebonds.net                  10/10     positive tone
+carebonds.org                  10/10     positive tone
+caremates.net                  10/10     well-balanced
+carefolks.net                  10/10     well-balanced
+carefolks.org                  10/10     well-balanced
+carefriends.net                10/10     positive tone
+caresouls.com                  10/10     positive tone
+caresouls.net                  10/10     positive tone
+caresouls.org                  10/10     positive tone
+careties.net                   10/10     well-balanced
+careties.org                   10/10     well-balanced
+carepair.net                   10/10     well-balanced
+caretwo.net                    10/10     well-balanced
+caretwo.org                    10/10     well-balanced
+carewave.net                   10/10     well-balanced
+carewave.org                   10/10     well-balanced
+carespark.net                  10/10     positive tone
+carespark.org                  10/10     positive tone
+careglow.net                   10/10     positive tone
+careglow.org                   10/10     positive tone
+carelight.org                  10/10     positive tone
+carewings.org                  10/10     positive tone
+carehope.net                   10/10     positive tone
+careherpes.com                 10/10     well-balanced
+careherpes.net                 10/10     well-balanced
+careherpes.org                 10/10     well-balanced
+carehsv.com                    10/10     well-balanced
+carehsv.net                    10/10     well-balanced
+carehsv.org                    10/10     well-balanced
+careaids.net                   10/10     well-balanced
+careaids.org                   10/10     well-balanced
+carecommunity.com              10/10     positive tone
+carecommunity.net              10/10     positive tone
+caresupport.net                10/10     positive tone
+opensingles.net                10/10     well-balanced
+opensingles.org                10/10     well-balanced
+openmatch.org                  10/10     well-balanced
+openbonds.net                  10/10     positive tone
+openbonds.org                  10/10     positive tone
+openmates.net                  10/10     well-balanced
+openfolks.com                  10/10     well-balanced
+openfolks.net                  10/10     well-balanced
+openfolks.org                  10/10     well-balanced
+openfriends.net                10/10     positive tone
+openfriends.org                10/10     positive tone
+openspot.com                   10/10     well-balanced
+opensite.com                   10/10     well-balanced
+openweb.net                    10/10     well-balanced
+openweb.org                    10/10     well-balanced
+openpair.net                   10/10     well-balanced
+opentwo.net                    10/10     well-balanced
+opentwo.org                    10/10     well-balanced
+openglow.net                   10/10     positive tone
+openwings.com                  10/10     positive tone
+openhope.net                   10/10     positive tone
+openherpes.com                 10/10     well-balanced
+openherpes.net                 10/10     well-balanced
+openherpes.org                 10/10     well-balanced
+openhsv.com                    10/10     well-balanced
+openhsv.net                    10/10     well-balanced
+openhsv.org                    10/10     well-balanced
+openaids.net                   10/10     well-balanced
+openaids.org                   10/10     well-balanced
+opencommunity.net              10/10     positive tone
+opensafe.org                   10/10     positive tone
+freecircle.net                 10/10     hard to spell, positive tone
+freecircle.org                 10/10     hard to spell, positive tone
+freecommunity.net              10/10     hard to spell, positive tone
+clearcircle.net                10/10     positive tone
+clearzone.org                  10/10     well-balanced
+clearhub.org                   10/10     well-balanced
+clearherpes.com                10/10     well-balanced
+clearherpes.net                10/10     well-balanced
+clearherpes.org                10/10     well-balanced
+clearhsv.com                   10/10     well-balanced
+clearhsv.net                   10/10     well-balanced
+clearhsv.org                   10/10     well-balanced
+clearaids.net                  10/10     well-balanced
+clearaids.org                  10/10     well-balanced
+clearcommunity.com             10/10     positive tone
+clearcommunity.net             10/10     positive tone
+freshcircle.net                10/10     positive tone
+freshcircle.org                10/10     positive tone
+freshherpes.com                10/10     well-balanced
+freshherpes.net                10/10     well-balanced
+freshherpes.org                10/10     well-balanced
+freshhsv.com                   10/10     well-balanced
+freshhsv.net                   10/10     well-balanced
+freshhsv.org                   10/10     well-balanced
+freshaids.net                  10/10     well-balanced
+freshaids.org                  10/10     well-balanced
+freshcommunity.org             10/10     positive tone
+freshsupport.net               10/10     positive tone
+freshsupport.org               10/10     positive tone
+freshsafe.net                  10/10     positive tone
+freshsafe.org                  10/10     positive tone
+softcircle.net                 10/10     positive tone
+softherpes.com                 10/10     well-balanced
+softherpes.net                 10/10     well-balanced
+softherpes.org                 10/10     well-balanced
+softhsv.com                    10/10     well-balanced
+softhsv.net                    10/10     well-balanced
+softhsv.org                    10/10     well-balanced
+softaids.com                   10/10     well-balanced
+softaids.net                   10/10     well-balanced
+softaids.org                   10/10     well-balanced
+softcommunity.net              10/10     positive tone
+softcommunity.org              10/10     positive tone
+softsupport.net                10/10     positive tone
+softsupport.org                10/10     positive tone
+softsafe.net                   10/10     positive tone
+softsafe.org                   10/10     positive tone
+calmcircle.com                 10/10     positive tone
+calmcircle.net                 10/10     positive tone
+calmhub.net                    10/10     well-balanced
+calmherpes.com                 10/10     well-balanced
+calmherpes.net                 10/10     well-balanced
+calmherpes.org                 10/10     well-balanced
+calmhsv.com                    10/10     well-balanced
+calmhsv.net                    10/10     well-balanced
+calmhsv.org                    10/10     well-balanced
+calmaids.net                   10/10     well-balanced
+calmaids.org                   10/10     well-balanced
+calmcommunity.net              10/10     positive tone
+calmcommunity.org              10/10     positive tone
+calmsafe.com                   10/10     positive tone
+calmsafe.net                   10/10     positive tone
+calmsafe.org                   10/10     positive tone
+purecircle.net                 10/10     positive tone
+purecircle.org                 10/10     positive tone
+purezone.com                   10/10     well-balanced
+purehub.com                    10/10     well-balanced
+pureherpes.com                 10/10     well-balanced
+pureherpes.net                 10/10     well-balanced
+pureherpes.org                 10/10     well-balanced
+purehsv.com                    10/10     well-balanced
+purehsv.net                    10/10     well-balanced
+purehsv.org                    10/10     well-balanced
+pureaids.net                   10/10     well-balanced
+pureaids.org                   10/10     well-balanced
+noblecircle.net                10/10     positive tone
+noblehub.net                   10/10     well-balanced
+noblehub.org                   10/10     well-balanced
+nobleherpes.com                10/10     well-balanced
+nobleherpes.net                10/10     well-balanced
+nobleherpes.org                10/10     well-balanced
+noblehsv.com                   10/10     well-balanced
+noblehsv.net                   10/10     well-balanced
+noblehsv.org                   10/10     well-balanced
+nobleaids.com                  10/10     well-balanced
+nobleaids.net                  10/10     well-balanced
+nobleaids.org                  10/10     well-balanced
+noblecommunity.net             10/10     positive tone
+noblesupport.org               10/10     positive tone
+noblesafe.net                  10/10     positive tone
+noblesafe.org                  10/10     positive tone
+proudcircle.net                10/10     positive tone
+proudcircle.org                10/10     positive tone
+proudhub.net                   10/10     well-balanced
+proudhub.org                   10/10     well-balanced
+proudherpes.com                10/10     well-balanced
+proudherpes.net                10/10     well-balanced
+proudherpes.org                10/10     well-balanced
+proudhsv.com                   10/10     well-balanced
+proudhsv.net                   10/10     well-balanced
+proudhsv.org                   10/10     well-balanced
+proudaids.com                  10/10     well-balanced
+proudaids.net                  10/10     well-balanced
+proudaids.org                  10/10     well-balanced
+proudcommunity.net             10/10     positive tone
+proudcommunity.org             10/10     positive tone
+proudsupport.com               10/10     positive tone
+proudsupport.net               10/10     positive tone
+proudsupport.org               10/10     positive tone
+proudsafe.net                  10/10     positive tone
+proudsafe.org                  10/10     positive tone
+surecircle.org                 10/10     positive tone
+surezone.net                   10/10     well-balanced
+surezone.org                   10/10     well-balanced
+surehub.org                    10/10     well-balanced
+sureherpes.com                 10/10     well-balanced
+sureherpes.net                 10/10     well-balanced
+sureherpes.org                 10/10     well-balanced
+surehsv.com                    10/10     well-balanced
+surehsv.net                    10/10     well-balanced
+surehsv.org                    10/10     well-balanced
+sureaids.com                   10/10     well-balanced
+sureaids.net                   10/10     well-balanced
+sureaids.org                   10/10     well-balanced
+surecommunity.com              10/10     positive tone
+surecommunity.net              10/10     positive tone
+surecommunity.org              10/10     positive tone
+suresupport.org                10/10     positive tone
+deepzone.org                   10/10     hard to spell, positive tone
+deephub.org                    10/10     hard to spell, positive tone
+deepherpes.com                 10/10     hard to spell, positive tone
+deepherpes.net                 10/10     hard to spell, positive tone
+deepherpes.org                 10/10     hard to spell, positive tone
+deephsv.com                    10/10     hard to spell, positive tone
+deephsv.net                    10/10     hard to spell, positive tone
+deephsv.org                    10/10     hard to spell, positive tone
+deepaids.com                   10/10     hard to spell, positive tone
+deepaids.net                   10/10     hard to spell, positive tone
+deepaids.org                   10/10     hard to spell, positive tone
+deepcommunity.net              10/10     hard to spell, positive tone
+deepcommunity.org              10/10     hard to spell, positive tone
+deepsupport.net                10/10     hard to spell, positive tone
+deepsupport.org                10/10     hard to spell, positive tone
+richcircle.net                 10/10     positive tone
+richcircle.org                 10/10     positive tone
+richzone.org                   10/10     positive tone
+richhub.net                    10/10     positive tone
+richhub.org                    10/10     positive tone
+richherpes.com                 10/10     positive tone
+richherpes.net                 10/10     positive tone
+richherpes.org                 10/10     positive tone
+richhsv.com                    10/10     positive tone
+richhsv.net                    10/10     positive tone
+richhsv.org                    10/10     positive tone
+richaids.com                   10/10     positive tone
+richaids.net                   10/10     positive tone
+richaids.org                   10/10     positive tone
+richcommunity.com              10/10     positive tone
+richcommunity.org              10/10     positive tone
+richsupport.com                10/10     positive tone
+richsupport.net                10/10     positive tone
+richsupport.org                10/10     positive tone
+richsafe.net                   10/10     positive tone
+richsafe.org                   10/10     positive tone
+primecircle.org                10/10     positive tone
+primezone.com                  10/10     positive tone
+primeherpes.com                10/10     positive tone
+primeherpes.net                10/10     positive tone
+primeherpes.org                10/10     positive tone
+primehsv.com                   10/10     positive tone
+primehsv.net                   10/10     positive tone
+primehsv.org                   10/10     positive tone
+primeaids.com                  10/10     positive tone
+primeaids.net                  10/10     positive tone
+primeaids.org                  10/10     positive tone
+primesupport.org               10/10     positive tone
+primesafe.net                  10/10     positive tone
+primesafe.org                  10/10     positive tone
+elitezone.org                  10/10     positive tone
+eliteherpes.com                10/10     positive tone
+eliteherpes.net                10/10     positive tone
+eliteherpes.org                10/10     positive tone
+elitehsv.net                   10/10     positive tone
+elitehsv.org                   10/10     positive tone
+eliteaids.com                  10/10     positive tone
+eliteaids.net                  10/10     positive tone
+eliteaids.org                  10/10     positive tone
+elitesupport.net               10/10     positive tone
+elitesafe.org                  10/10     positive tone
+bestcircle.net                 10/10     positive tone
+bestcircle.org                 10/10     positive tone
+bestzone.com                   10/10     positive tone
+bestherpes.com                 10/10     positive tone
+bestherpes.net                 10/10     positive tone
+bestherpes.org                 10/10     positive tone
+besthsv.com                    10/10     positive tone
+besthsv.net                    10/10     positive tone
+besthsv.org                    10/10     positive tone
+bestaids.net                   10/10     positive tone
+bestaids.org                   10/10     positive tone
+bestcommunity.org              10/10     positive tone
+bestsafe.net                   10/10     positive tone
+bestsafe.org                   10/10     positive tone
+topzone.net                    10/10     positive tone
+topherpes.com                  10/10     positive tone
+topherpes.net                  10/10     positive tone
+topherpes.org                  10/10     positive tone
+tophsv.com                     10/10     positive tone
+tophsv.net                     10/10     positive tone
+tophsv.org                     10/10     positive tone
+topaids.net                    10/10     positive tone
+topaids.org                    10/10     positive tone
+topcommunity.net               10/10     positive tone
+topcommunity.org               10/10     positive tone
+firsthub.net                   10/10     positive tone
+firstherpes.com                10/10     positive tone
+firstherpes.net                10/10     positive tone
+firstherpes.org                10/10     positive tone
+firsthsv.net                   10/10     positive tone
+firsthsv.org                   10/10     positive tone
+firstaids.net                  10/10     positive tone
+firstaids.org                  10/10     positive tone
+firstsupport.org               10/10     positive tone
+firstsafe.net                  10/10     positive tone
+sharesingles.com               10/10     positive tone
+sharesingles.net               10/10     positive tone
+sharesingles.org               10/10     positive tone
+sharehearts.net                10/10     positive tone
+sharecircle.com                10/10     positive tone
+sharecircle.net                10/10     positive tone
+shareconnect.net               10/10     positive tone
+sharematch.net                 10/10     positive tone
+sharematch.org                 10/10     positive tone
+sharelink.com                  10/10     positive tone
+sharelink.org                  10/10     positive tone
+sharebonds.net                 10/10     positive tone
+sharebonds.org                 10/10     positive tone
+sharemates.org                 10/10     positive tone
+sharefolks.net                 10/10     positive tone
+sharefolks.org                 10/10     positive tone
+sharefriends.org               10/10     positive tone
+sharesouls.net                 10/10     positive tone
+sharesouls.org                 10/10     positive tone
+sharepaths.net                 10/10     positive tone
+sharepaths.org                 10/10     positive tone
+sharespot.net                  10/10     positive tone
+sharesite.com                  10/10     positive tone
+shareweb.net                   10/10     positive tone
+shareties.net                  10/10     positive tone
+shareties.org                  10/10     positive tone
+sharepair.net                  10/10     positive tone
+sharetwo.net                   10/10     positive tone
+sharetwo.org                   10/10     positive tone
+shareglow.net                  10/10     positive tone
+sharelight.net                 10/10     positive tone
+sharewings.net                 10/10     positive tone
+sharewings.org                 10/10     positive tone
+shareherpes.com                10/10     positive tone
+shareherpes.net                10/10     positive tone
+shareherpes.org                10/10     positive tone
+sharehsv.com                   10/10     positive tone
+sharehsv.net                   10/10     positive tone
+sharehsv.org                   10/10     positive tone
+shareaids.com                  10/10     positive tone
+shareaids.net                  10/10     positive tone
+shareaids.org                  10/10     positive tone
+sharecommunity.net             10/10     positive tone
+sharesupport.net               10/10     positive tone
+connectcircle.net              10/10     positive tone
+connecthub.net                 10/10     positive tone
+connectherpes.com              10/10     positive tone
+connectherpes.net              10/10     positive tone
+connectherpes.org              10/10     positive tone
+connecthsv.net                 10/10     positive tone
+connecthsv.org                 10/10     positive tone
+connectaids.com                10/10     positive tone
+connectaids.net                10/10     positive tone
+connectaids.org                10/10     positive tone
+connectsafe.org                10/10     positive tone
+connectioncircle.net           10/10     slightly long, positive tone
+connectionzone.com             10/10     positive tone
+connectionzone.net             10/10     positive tone
+connectionzone.org             10/10     positive tone
+connectionherpes.com           10/10     slightly long, positive tone
+connectionherpes.net           10/10     slightly long, positive tone
+connectionherpes.org           10/10     slightly long, positive tone
+connectionhsv.com              10/10     positive tone
+connectionhsv.net              10/10     positive tone
+connectionhsv.org              10/10     positive tone
+connectionaids.com             10/10     positive tone
+connectionaids.net             10/10     positive tone
+connectionaids.org             10/10     positive tone
+connectionsafe.com             10/10     positive tone
+connectionsafe.net             10/10     positive tone
+connectionsafe.org             10/10     positive tone
+herpessingles.net              10/10     well-balanced
+herpeshearts.com               10/10     positive tone
+herpeshearts.net               10/10     positive tone
+herpeshearts.org               10/10     positive tone
+herpescircle.com               10/10     positive tone
+herpescircle.net               10/10     positive tone
+herpescircle.org               10/10     positive tone
+herpesconnect.com              10/10     positive tone
+herpesconnect.net              10/10     positive tone
+herpesconnect.org              10/10     positive tone
+herpesmatch.net                10/10     well-balanced
+herpesmatch.org                10/10     well-balanced
+herpeslink.com                 10/10     well-balanced
+herpeslink.net                 10/10     well-balanced
+herpeslink.org                 10/10     well-balanced
+herpesbonds.com                10/10     positive tone
+herpesbonds.net                10/10     positive tone
+herpesbonds.org                10/10     positive tone
+herpesmates.com                10/10     well-balanced
+herpesmates.net                10/10     well-balanced
+herpesmates.org                10/10     well-balanced
+herpesfolks.com                10/10     well-balanced
+herpesfolks.net                10/10     well-balanced
+herpesfolks.org                10/10     well-balanced
+herpesfriends.net              10/10     positive tone
+herpesfriends.org              10/10     positive tone
+herpessouls.com                10/10     positive tone
+herpessouls.net                10/10     positive tone
+herpessouls.org                10/10     positive tone
+herpespaths.com                10/10     well-balanced
+herpespaths.net                10/10     well-balanced
+herpespaths.org                10/10     well-balanced
+herpeszone.net                 10/10     well-balanced
+herpeszone.org                 10/10     well-balanced
+herpeshub.net                  10/10     well-balanced
+herpeshub.org                  10/10     well-balanced
+herpesspot.com                 10/10     well-balanced
+herpesspot.net                 10/10     well-balanced
+herpesspot.org                 10/10     well-balanced
+herpessite.com                 10/10     well-balanced
+herpessite.net                 10/10     well-balanced
+herpesweb.org                  10/10     well-balanced
+herpesties.com                 10/10     well-balanced
+herpesties.net                 10/10     well-balanced
+herpesties.org                 10/10     well-balanced
+herpespair.com                 10/10     well-balanced
+herpespair.net                 10/10     well-balanced
+herpespair.org                 10/10     well-balanced
+herpestwo.com                  10/10     well-balanced
+herpestwo.net                  10/10     well-balanced
+herpestwo.org                  10/10     well-balanced
+herpeswave.com                 10/10     well-balanced
+herpeswave.net                 10/10     well-balanced
+herpeswave.org                 10/10     well-balanced
+herpesflow.com                 10/10     positive tone
+herpesflow.net                 10/10     positive tone
+herpesflow.org                 10/10     positive tone
+herpesspark.com                10/10     positive tone
+herpesspark.net                10/10     positive tone
+herpesspark.org                10/10     positive tone
+herpesglow.com                 10/10     positive tone
+herpesglow.net                 10/10     positive tone
+herpesglow.org                 10/10     positive tone
+herpeslight.com                10/10     positive tone
+herpeslight.net                10/10     positive tone
+herpeslight.org                10/10     positive tone
+herpeswings.com                10/10     positive tone
+herpeswings.net                10/10     positive tone
+herpeswings.org                10/10     positive tone
+herpeshope.net                 10/10     positive tone
+herpeshope.org                 10/10     positive tone
+herpesherpes.com               10/10     well-balanced
+herpesherpes.net               10/10     well-balanced
+herpesherpes.org               10/10     well-balanced
+herpeshsv.com                  10/10     well-balanced
+herpeshsv.net                  10/10     well-balanced
+herpeshsv.org                  10/10     well-balanced
+herpesaids.com                 10/10     well-balanced
+herpesaids.net                 10/10     well-balanced
+herpesaids.org                 10/10     well-balanced
+herpescommunity.net            10/10     positive tone
+herpessupport.net              10/10     positive tone
+herpessafe.com                 10/10     positive tone
+herpessafe.net                 10/10     positive tone
+herpessafe.org                 10/10     positive tone
+hsvhearts.com                  10/10     positive tone
+hsvhearts.net                  10/10     positive tone
+hsvhearts.org                  10/10     positive tone
+hsvcircle.com                  10/10     positive tone
+hsvcircle.net                  10/10     positive tone
+hsvcircle.org                  10/10     positive tone
+hsvconnect.com                 10/10     positive tone
+hsvconnect.net                 10/10     positive tone
+hsvconnect.org                 10/10     positive tone
+hsvmatch.com                   10/10     well-balanced
+hsvmatch.net                   10/10     well-balanced
+hsvmatch.org                   10/10     well-balanced
+hsvlink.net                    10/10     well-balanced
+hsvlink.org                    10/10     well-balanced
+hsvbonds.com                   10/10     positive tone
+hsvbonds.net                   10/10     positive tone
+hsvbonds.org                   10/10     positive tone
+hsvmates.net                   10/10     well-balanced
+hsvfolks.com                   10/10     well-balanced
+hsvfolks.net                   10/10     well-balanced
+hsvfolks.org                   10/10     well-balanced
+hsvfriends.net                 10/10     positive tone
+hsvfriends.org                 10/10     positive tone
+hsvsouls.com                   10/10     positive tone
+hsvsouls.net                   10/10     positive tone
+hsvsouls.org                   10/10     positive tone
+hsvpaths.com                   10/10     well-balanced
+hsvpaths.net                   10/10     well-balanced
+hsvpaths.org                   10/10     well-balanced
+hsvzone.com                    10/10     well-balanced
+hsvzone.net                    10/10     well-balanced
+hsvzone.org                    10/10     well-balanced
+hsvhub.com                     10/10     well-balanced
+hsvhub.net                     10/10     well-balanced
+hsvhub.org                     10/10     well-balanced
+hsvspot.com                    10/10     well-balanced
+hsvspot.net                    10/10     well-balanced
+hsvspot.org                    10/10     well-balanced
+hsvsite.com                    10/10     well-balanced
+hsvsite.net                    10/10     well-balanced
+hsvsite.org                    10/10     well-balanced
+hsvweb.com                     10/10     well-balanced
+hsvweb.net                     10/10     well-balanced
+hsvweb.org                     10/10     well-balanced
+hsvties.com                    10/10     well-balanced
+hsvties.net                    10/10     well-balanced
+hsvties.org                    10/10     well-balanced
+hsvpair.com                    10/10     well-balanced
+hsvpair.net                    10/10     well-balanced
+hsvpair.org                    10/10     well-balanced
+hsvtwo.com                     10/10     well-balanced
+hsvtwo.net                     10/10     well-balanced
+hsvtwo.org                     10/10     well-balanced
+hsvwave.com                    10/10     well-balanced
+hsvwave.net                    10/10     well-balanced
+hsvwave.org                    10/10     well-balanced
+hsvflow.com                    10/10     positive tone
+hsvflow.net                    10/10     positive tone
+hsvflow.org                    10/10     positive tone
+hsvspark.com                   10/10     positive tone
+hsvspark.net                   10/10     positive tone
+hsvspark.org                   10/10     positive tone
+hsvglow.com                    10/10     positive tone
+hsvglow.net                    10/10     positive tone
+hsvglow.org                    10/10     positive tone
+hsvlight.com                   10/10     positive tone
+hsvlight.net                   10/10     positive tone
+hsvlight.org                   10/10     positive tone
+hsvwings.net                   10/10     positive tone
+hsvwings.org                   10/10     positive tone
+hsvhope.net                    10/10     positive tone
+hsvhope.org                    10/10     positive tone
+hsvherpes.net                  10/10     well-balanced
+hsvherpes.org                  10/10     well-balanced
+hsvhsv.com                     10/10     well-balanced
+hsvhsv.net                     10/10     well-balanced
+hsvhsv.org                     10/10     well-balanced
+hsvaids.com                    10/10     well-balanced
+hsvaids.net                    10/10     well-balanced
+hsvaids.org                    10/10     well-balanced
+hsvcommunity.net               10/10     positive tone
+hsvcommunity.org               10/10     positive tone
+hsvsupport.net                 10/10     positive tone
+hsvsupport.org                 10/10     positive tone
+hsvsafe.com                    10/10     positive tone
+hsvsafe.net                    10/10     positive tone
+hsvsafe.org                    10/10     positive tone
+aidssingles.net                10/10     well-balanced
+aidssingles.org                10/10     well-balanced
+aidshearts.net                 10/10     positive tone
+aidshearts.org                 10/10     positive tone
+aidscircle.com                 10/10     positive tone
+aidscircle.net                 10/10     positive tone
+aidscircle.org                 10/10     positive tone
+aidsconnect.org                10/10     positive tone
+aidsmatch.com                  10/10     well-balanced
+aidsmatch.net                  10/10     well-balanced
+aidsmatch.org                  10/10     well-balanced
+aidslink.net                   10/10     well-balanced
+aidsbonds.com                  10/10     positive tone
+aidsbonds.net                  10/10     positive tone
+aidsbonds.org                  10/10     positive tone
+aidsmates.com                  10/10     well-balanced
+aidsmates.net                  10/10     well-balanced
+aidsmates.org                  10/10     well-balanced
+aidsfolks.com                  10/10     well-balanced
+aidsfolks.net                  10/10     well-balanced
+aidsfolks.org                  10/10     well-balanced
+aidsfriends.com                10/10     positive tone
+aidsfriends.net                10/10     positive tone
+aidsfriends.org                10/10     positive tone
+aidssouls.com                  10/10     positive tone
+aidssouls.net                  10/10     positive tone
+aidssouls.org                  10/10     positive tone
+aidspaths.com                  10/10     well-balanced
+aidspaths.net                  10/10     well-balanced
+aidspaths.org                  10/10     well-balanced
+aidszone.com                   10/10     well-balanced
+aidszone.net                   10/10     well-balanced
+aidszone.org                   10/10     well-balanced
+aidshub.net                    10/10     well-balanced
+aidshub.org                    10/10     well-balanced
+aidsspot.com                   10/10     well-balanced
+aidsspot.net                   10/10     well-balanced
+aidsspot.org                   10/10     well-balanced
+aidssite.net                   10/10     well-balanced
+aidsweb.com                    10/10     well-balanced
+aidsweb.net                    10/10     well-balanced
+aidsweb.org                    10/10     well-balanced
+aidsties.com                   10/10     well-balanced
+aidsties.net                   10/10     well-balanced
+aidsties.org                   10/10     well-balanced
+aidspair.com                   10/10     well-balanced
+aidspair.net                   10/10     well-balanced
+aidspair.org                   10/10     well-balanced
+aidstwo.com                    10/10     well-balanced
+aidstwo.net                    10/10     well-balanced
+aidstwo.org                    10/10     well-balanced
+aidswave.com                   10/10     well-balanced
+aidswave.net                   10/10     well-balanced
+aidswave.org                   10/10     well-balanced
+aidsflow.com                   10/10     positive tone
+aidsflow.net                   10/10     positive tone
+aidsflow.org                   10/10     positive tone
+aidsspark.com                  10/10     positive tone
+aidsspark.net                  10/10     positive tone
+aidsspark.org                  10/10     positive tone
+aidsglow.com                   10/10     positive tone
+aidsglow.net                   10/10     positive tone
+aidsglow.org                   10/10     positive tone
+aidslight.com                  10/10     positive tone
+aidslight.net                  10/10     positive tone
+aidslight.org                  10/10     positive tone
+aidswings.com                  10/10     positive tone
+aidswings.net                  10/10     positive tone
+aidswings.org                  10/10     positive tone
+aidshope.com                   10/10     positive tone
+aidshope.net                   10/10     positive tone
+aidsherpes.com                 10/10     well-balanced
+aidsherpes.net                 10/10     well-balanced
+aidsherpes.org                 10/10     well-balanced
+aidshsv.com                    10/10     well-balanced
+aidshsv.net                    10/10     well-balanced
+aidshsv.org                    10/10     well-balanced
+aidsaids.net                   10/10     well-balanced
+aidsaids.org                   10/10     well-balanced
+aidscommunity.net              10/10     positive tone
+aidscommunity.org              10/10     positive tone
+aidssupport.net                10/10     positive tone
+aidssupport.org                10/10     positive tone
+aidssafe.net                   10/10     positive tone
+aidssafe.org                   10/10     positive tone
+ourzone.net                    10/10     well-balanced
+ourherpes.com                  10/10     well-balanced
+ourherpes.net                  10/10     well-balanced
+ourherpes.org                  10/10     well-balanced
+ourhsv.net                     10/10     well-balanced
+ourhsv.org                     10/10     well-balanced
+ouraids.com                    10/10     well-balanced
+ouraids.net                    10/10     well-balanced
+ouraids.org                    10/10     well-balanced
+ourcommunity.com               10/10     positive tone
+oursupport.org                 10/10     positive tone
+yourcircle.com                 10/10     positive tone
+yourzone.net                   10/10     well-balanced
+yourhub.net                    10/10     well-balanced
+yourhub.org                    10/10     well-balanced
+yourherpes.com                 10/10     well-balanced
+yourherpes.net                 10/10     well-balanced
+yourherpes.org                 10/10     well-balanced
+yourhsv.com                    10/10     well-balanced
+yourhsv.net                    10/10     well-balanced
+yourhsv.org                    10/10     well-balanced
+youraids.net                   10/10     well-balanced
+youraids.org                   10/10     well-balanced
+yoursafe.net                   10/10     positive tone
+yoursafe.org                   10/10     positive tone
+positivehearts.net             10/10     positive tone
+positivecircle.net             10/10     positive tone
+positivematch.net              10/10     positive tone
+positivelink.net               10/10     positive tone
+positivelink.org               10/10     positive tone
+positivebonds.net              10/10     positive tone
+positivebonds.org              10/10     positive tone
+positivemates.com              10/10     positive tone
+positivemates.net              10/10     positive tone
+positivemates.org              10/10     positive tone
+positivefolks.net              10/10     positive tone
+positivefolks.org              10/10     positive tone
+positivefriends.com            10/10     positive tone
+positivefriends.net            10/10     positive tone
+positivefriends.org            10/10     positive tone
+positivesouls.net              10/10     positive tone
+positivezone.net               10/10     positive tone
+positivezone.org               10/10     positive tone
+positivehub.net                10/10     positive tone
+positivehub.org                10/10     positive tone
+positivespot.org               10/10     positive tone
+positivesite.net               10/10     positive tone
+positivesite.org               10/10     positive tone
+positiveweb.net                10/10     positive tone
+positiveties.com               10/10     positive tone
+positiveties.net               10/10     positive tone
+positiveties.org               10/10     positive tone
+positivepair.com               10/10     positive tone
+positivepair.net               10/10     positive tone
+positivepair.org               10/10     positive tone
+positivetwo.net                10/10     positive tone
+positivetwo.org                10/10     positive tone
+positivewave.org               10/10     positive tone
+positivespark.net              10/10     positive tone
+positivespark.org              10/10     positive tone
+positiveglow.net               10/10     positive tone
+positiveglow.org               10/10     positive tone
+positivewings.net              10/10     positive tone
+positivewings.org              10/10     positive tone
+positivehope.net               10/10     positive tone
+positiveherpes.net             10/10     positive tone
+positiveherpes.org             10/10     positive tone
+positivehsv.com                10/10     positive tone
+positivehsv.net                10/10     positive tone
+positivehsv.org                10/10     positive tone
+positiveaids.com               10/10     positive tone
+positiveaids.net               10/10     positive tone
+positiveaids.org               10/10     positive tone
+positivesupport.com            10/10     positive tone
+positivesupport.net            10/10     positive tone
+positivesafe.net               10/10     positive tone
+positivesafe.org               10/10     positive tone
+statussingles.net              10/10     well-balanced
+statussingles.org              10/10     well-balanced
+statushearts.com               10/10     positive tone
+statushearts.net               10/10     positive tone
+statushearts.org               10/10     positive tone
+statuscircle.net               10/10     positive tone
+statuscircle.org               10/10     positive tone
+statusconnect.net              10/10     positive tone
+statusconnect.org              10/10     positive tone
+statuslink.net                 10/10     well-balanced
+statuslink.org                 10/10     well-balanced
+statusbonds.com                10/10     positive tone
+statusbonds.net                10/10     positive tone
+statusbonds.org                10/10     positive tone
+statusmates.net                10/10     well-balanced
+statusmates.org                10/10     well-balanced
+statusfolks.com                10/10     well-balanced
+statusfolks.net                10/10     well-balanced
+statusfolks.org                10/10     well-balanced
+statusfriends.com              10/10     positive tone
+statusfriends.net              10/10     positive tone
+statusfriends.org              10/10     positive tone
+statussouls.com                10/10     positive tone
+statussouls.net                10/10     positive tone
+statussouls.org                10/10     positive tone
+statuspaths.com                10/10     well-balanced
+statuspaths.net                10/10     well-balanced
+statuspaths.org                10/10     well-balanced
+statuszone.net                 10/10     well-balanced
+statuszone.org                 10/10     well-balanced
+statusspot.net                 10/10     well-balanced
+statusspot.org                 10/10     well-balanced
+statussite.com                 10/10     well-balanced
+statussite.org                 10/10     well-balanced
+statusweb.net                  10/10     well-balanced
+statusweb.org                  10/10     well-balanced
+statusties.com                 10/10     well-balanced
+statusties.net                 10/10     well-balanced
+statusties.org                 10/10     well-balanced
+statuspair.com                 10/10     well-balanced
+statuspair.net                 10/10     well-balanced
+statuspair.org                 10/10     well-balanced
+statustwo.net                  10/10     well-balanced
+statustwo.org                  10/10     well-balanced
+statuswave.net                 10/10     well-balanced
+statuswave.org                 10/10     well-balanced
+statusspark.net                10/10     positive tone
+statusspark.org                10/10     positive tone
+statusglow.org                 10/10     positive tone
+statuswings.net                10/10     positive tone
+statuswings.org                10/10     positive tone
+statushope.com                 10/10     positive tone
+statushope.net                 10/10     positive tone
+statushope.org                 10/10     positive tone
+statusherpes.com               10/10     well-balanced
+statusherpes.net               10/10     well-balanced
+statusherpes.org               10/10     well-balanced
+statushsv.com                  10/10     well-balanced
+statushsv.net                  10/10     well-balanced
+statushsv.org                  10/10     well-balanced
+statusaids.com                 10/10     well-balanced
+statusaids.net                 10/10     well-balanced
+statusaids.org                 10/10     well-balanced
+statuscommunity.net            10/10     positive tone
+statuscommunity.org            10/10     positive tone
+statussupport.net              10/10     positive tone
+statussupport.org              10/10     positive tone
+statussafe.net                 10/10     positive tone
+statussafe.org                 10/10     positive tone
+supportsingles.com             10/10     positive tone
+supportsingles.net             10/10     positive tone
+supportsingles.org             10/10     positive tone
+supporthearts.com              10/10     positive tone
+supporthearts.net              10/10     positive tone
+supportmatch.net               10/10     positive tone
+supportbonds.com               10/10     positive tone
+supportbonds.net               10/10     positive tone
+supportbonds.org               10/10     positive tone
+supportmates.net               10/10     positive tone
+supportmates.org               10/10     positive tone
+supportfolks.net               10/10     positive tone
+supportfolks.org               10/10     positive tone
+supportfriends.net             10/10     positive tone
+supportsouls.com               10/10     positive tone
+supportsouls.net               10/10     positive tone
+supportsouls.org               10/10     positive tone
+supportpaths.com               10/10     positive tone
+supportpaths.net               10/10     positive tone
+supportpaths.org               10/10     positive tone
+supportzone.net                10/10     positive tone
+supporthub.com                 10/10     positive tone
+supporthub.org                 10/10     positive tone
+supportspot.net                10/10     positive tone
+supportspot.org                10/10     positive tone
+supportsite.org                10/10     positive tone
+supportties.net                10/10     positive tone
+supportties.org                10/10     positive tone
+supportpair.net                10/10     positive tone
+supportpair.org                10/10     positive tone
+supporttwo.com                 10/10     positive tone
+supporttwo.net                 10/10     positive tone
+supporttwo.org                 10/10     positive tone
+supportwave.net                10/10     positive tone
+supportwave.org                10/10     positive tone
+supportflow.net                10/10     positive tone
+supportflow.org                10/10     positive tone
+supportspark.net               10/10     positive tone
+supportspark.org               10/10     positive tone
+supportglow.com                10/10     positive tone
+supportglow.net                10/10     positive tone
+supportglow.org                10/10     positive tone
+supportlight.org               10/10     positive tone
+supportwings.net               10/10     positive tone
+supportwings.org               10/10     positive tone
+supporthope.net                10/10     positive tone
+supportherpes.com              10/10     positive tone
+supportherpes.net              10/10     positive tone
+supportherpes.org              10/10     positive tone
+supporthsv.com                 10/10     positive tone
+supporthsv.net                 10/10     positive tone
+supporthsv.org                 10/10     positive tone
+supportaids.net                10/10     positive tone
+supportaids.org                10/10     positive tone
+supportsupport.net             10/10     positive tone
+supportsupport.org             10/10     positive tone
+supportsafe.net                10/10     positive tone
+freehub.org                    9/10     hard to spell
+freeherpes.com                 9/10     hard to spell
+freeherpes.net                 9/10     hard to spell
+freeherpes.org                 9/10     hard to spell
+freehsv.com                    9/10     hard to spell
+freehsv.net                    9/10     hard to spell
+freehsv.org                    9/10     hard to spell
+freeaids.com                   9/10     hard to spell
+freeaids.net                   9/10     hard to spell
+freeaids.org                   9/10     hard to spell
+positivecommunity.net          9/10     slightly long, many syllables, positive tone
+positivecommunity.org          9/10     slightly long, many syllables, positive tone
