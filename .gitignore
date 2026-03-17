@@ -1,36 +1,97 @@
-# Python
+# =============================================================================
+# Standard .gitignore for all projects
+# Source: Specifications/gitignore
+# =============================================================================
+
+# --- Secrets & Environment ---
+.env
+.env.local
+.env.*.local
+*.secrets
+
+# --- Python ---
 __pycache__/
 *.py[cod]
-*$py.class
+*.pyo
+*.pyd
 *.so
-.Python
+*.egg
 *.egg-info/
 dist/
 build/
-*.egg
+wheels/
+MANIFEST
+.Python
 
-# Virtual environments
+# --- Virtual Environments ---
 venv/
-env/
+.venv/
 ENV/
-.venv
+env/
+env.bak/
+venv.bak/
+__pypackages__/
 
-# IDE
-.vscode/
+# --- Testing & Coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+nosetests.xml
+coverage.xml
+*.cover
+
+# --- Type Checkers ---
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Data / Runtime ---
+data/*.db
+data/*.sqlite
+data/*.pid
+*.db
+*.sqlite3
+*.sqlite3-journal
+
+# --- Generated Output ---
+usage_report*.html
+doc/_build/
+/site
+
+# --- Node / JS ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.next/
+.nuxt/
+dist/
+
+# --- OS ---
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- IDE / Editors ---
 .idea/
+.vscode/
 *.swp
 *.swo
 *~
 
-# Output files
-*.out
-v*.out
-available_domains.txt
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Local testing
-test_output/
-*.log
+# --- Claude Code ---
+.claude/
